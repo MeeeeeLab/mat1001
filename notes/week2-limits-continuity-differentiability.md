@@ -10,18 +10,22 @@
 
 普通极限：
 
-$$
+
+```math
 \lim_{x\to a}f(x)=L.
-$$
+```
+
 
 它问的是：x 靠近 a 时，**函数值**靠近哪里。f(a) 可以没定义，也可以与 L 不相等。
 
 导数：
 
-$$
+
+```math
 f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}{h}
 =\lim_{x\to a}\frac{f(x)-f(a)}{x-a}.
-$$
+```
+
 
 它问的是：**差商（平均变化率）**在间隔趋于零时靠近哪里。结果是瞬时变化率，也就是切线斜率。这里必须有 f(a)，而且极限必须是有限实数。
 
@@ -46,9 +50,11 @@ $$
 
 在函数于 a 两侧附近都有定义的通常情形下，有限双侧极限存在，当且仅当：
 
-$$
+
+```math
 \lim_{x\to a^-}f(x)=\lim_{x\to a^+}f(x)=L\in\mathbb R.
-$$
+```
+
 
 这一步没有检查 f(a)。因此，**极限存在不等于连续**。
 
@@ -72,10 +78,12 @@ f 在内部点 a 连续，当且仅当：
 
 > **课件定位：** [Week 2 · 第 41 页（单侧导数与双侧导数）](../references/week2/page-041.jpg)；[Week 2 · 第 42 页（绝对值函数的左右导数）](../references/week2/page-042.jpg)。
 
-$$
+
+```math
 f'_-(a)=\lim_{h\to0^-}\frac{f(a+h)-f(a)}{h},\qquad
 f'_+(a)=\lim_{h\to0^+}\frac{f(a+h)-f(a)}{h}.
-$$
+```
+
 
 左右导数都存在、有限且相等，才有普通双侧导数。左右导数中用的是**同一个实际函数值 f(a)**。
 
@@ -95,19 +103,23 @@ $$
 
 > **课件定位：** [Week 2 · 第 45 页（可导推出连续及证明）](../references/week2/page-045.jpg)；[Week 2 · 第 44 页（常见不可导情形）](../references/week2/page-044.jpg)；[Week 2 · 第 42 页（连续但不可导的反例）](../references/week2/page-042.jpg)。
 
-$$
+
+```math
 \text{可导}\Longrightarrow\text{连续},\qquad
 \text{不连续}\Longrightarrow\text{不可导}.
-$$
+```
+
 
 但连续不推出可导；不可导也不推出不连续。|x| 在 0 就同时说明这两个反向推断都不成立。
 
 理解可导为何推出连续：
 
-$$
+
+```math
 f(a+h)-f(a)
 =\frac{f(a+h)-f(a)}{h}\,h\longrightarrow f'(a)\cdot0=0.
-$$
+```
+
 
 有限的差商极限保证函数值的变化趋于零。
 
