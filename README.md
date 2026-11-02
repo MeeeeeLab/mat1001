@@ -1,6 +1,6 @@
 # MAT1001：核心知识点与易错辨析
 
-根据此前数学聊天中的疑问，对照上传的 Week 1–7 课件整理，并补全与这些问题相关的核心工具。保留概念辨析；具体作业的题号、数据和长计算省略，小例子只用于说明可迁移的方法。
+根据此前数学聊天中的疑问，对照上传的 Week 1–8 课件整理，并补全与这些问题相关的核心工具。保留概念辨析；具体作业的题号、数据和长计算省略，小例子只用于说明可迁移的方法。
 
 ## 笔记目录
 
@@ -22,6 +22,9 @@
 | [Week 7：定积分、可积性与平均值](notes/week7-definite-integrals-average-value.md) | 黎曼可积、间断与积分、正负面积、平均值与积分中值定理；英语术语表 |
 | [Week 7：FTC、变限积分与净变化](notes/week7-fundamental-theorem-net-change.md) | FTC1/2、上下限求导、链式法则、净变化、位移与路程；英语术语表 |
 | [Week 7：换元、对称性与两曲线间面积](notes/week7-substitution-area-between-curves.md) | 换元完整性、积分限、三角恒等式、奇偶、竖片与横片、反射换元；英语术语表 |
+| [Week 8：截面与旋转体体积](notes/week8-volumes-cross-sections.md) | 截面、半径、圆盘与圆环、柱壳补充；英语读题 |
+| [Week 8：弧长与旋转曲面面积](notes/week8-arc-length-surface-area.md) | 弧长微元、根号与绝对值、侧面积；英语读题 |
+| [Week 8：功与液体压力](notes/week8-work-fluid-forces.md) | 弹簧、提绳、抽水、液体力、单位检查；英语读题 |
 | [国内高数补充](notes/domestic-calculus-supplement.md) | 无穷小的阶、指数型重要极限、等价替换、指数对数求导、洛必达、低阶泰勒、单调有界数列；Week 5–6 补充见相应主题笔记 |
 
 连续性在 Week 1，导数及可微性在 Week 2；为了方便辨析，相关概念仍放在同一篇中。相关变化率在 Week 3 末尾预告、Week 4 正式展开，保留在原变化率笔记中。
@@ -79,6 +82,7 @@
 
 仓库现址：[MeeeeeLab/mat1001](https://github.com/MeeeeeLab/mat1001)。
 
-更新：2026-10-26。
+更新：2026-11-02。
+
 
 
