@@ -25,9 +25,9 @@
 | $`\arcsin x`$ | $`[-1,1]`$ | $`[-\pi/2,\pi/2]`$ |
 | $`\arccos x`$ | $`[-1,1]`$ | $`[0,\pi]`$ |
 | $`\arctan x`$ | $`\mathbb R`$ | $`(-\pi/2,\pi/2)`$ |
-| $`\operatorname{arccot}x`$ | $`\mathbb R`$ | $`(0,\pi)`$ |
-| $`\operatorname{arcsec}x`$ | $`\lvert x\rvert\ge1`$ | $`[0,\pi]\setminus\{\pi/2\}`$ |
-| $`\operatorname{arccsc}x`$ | $`\lvert x\rvert\ge1`$ | $`[-\pi/2,\pi/2]\setminus\{0\}`$ |
+| $`\mathrm{arccot}\,x`$ | $`\mathbb R`$ | $`(0,\pi)`$ |
+| $`\mathrm{arcsec}\,x`$ | $`\lvert x\rvert\ge1`$ | $`[0,\pi]\setminus\{\pi/2\}`$ |
+| $`\mathrm{arccsc}\,x`$ | $`\lvert x\rvert\ge1`$ | $`[-\pi/2,\pi/2]\setminus\{0\}`$ |
 
 后面三项按本课件的分支约定。例：$`\arcsin(\sin(5\pi/6))=\pi/6`$，因为正弦值是 $`1/2`$，主分支返回 $`\pi/6`$。反过来，$`\sin(\arcsin x)=x`$ 在 $`[-1,1]`$ 全部成立。[第 7 页](../references/week10/page-007.webp) 的余角关系是 $`\arcsin x+\arccos x=\pi/2`$；按主值定义可推广到整个 $`[-1,1]`$。
 
@@ -46,10 +46,10 @@
 | 复合函数 | 对 x 求导 | 公式条件（u 可导） |
 | --- | --- | --- |
 | $`\arcsin u,\ \arccos u`$ | $`\dfrac{u'}{\sqrt{1-u^2}},\ -\dfrac{u'}{\sqrt{1-u^2}}`$ | $`\lvert u\rvert<1`$ |
-| $`\arctan u,\ \operatorname{arccot}u`$ | $`\dfrac{u'}{1+u^2},\ -\dfrac{u'}{1+u^2}`$ | 任意实数 u |
-| $`\operatorname{arcsec}u,\ \operatorname{arccsc}u`$ | $`\dfrac{u'}{\lvert u\rvert\sqrt{u^2-1}},\ -\dfrac{u'}{\lvert u\rvert\sqrt{u^2-1}}`$ | $`\lvert u\rvert>1`$ |
+| $`\arctan u,\ \mathrm{arccot}\,u`$ | $`\dfrac{u'}{1+u^2},\ -\dfrac{u'}{1+u^2}`$ | 任意实数 u |
+| $`\mathrm{arcsec}\,u,\ \mathrm{arccsc}\,u`$ | $`\dfrac{u'}{\lvert u\rvert\sqrt{u^2-1}},\ -\dfrac{u'}{\lvert u\rvert\sqrt{u^2-1}}`$ | $`\lvert u\rvert>1`$ |
 
-例如 $`(\arcsin(x^2))'=2x/\sqrt{1-x^4}`$，适用于 $`\lvert x\rvert<1`$。反三角函数能在端点取值，并不代表上述求导公式在端点也成立；也不要把 $`\operatorname{arcsec}`$ 分母的绝对值去掉。
+例如 $`(\arcsin(x^2))'=2x/\sqrt{1-x^4}`$，适用于 $`\lvert x\rvert<1`$。反三角函数能在端点取值，并不代表上述求导公式在端点也成立；也不要把 $`\mathrm{arcsec}`$ 分母的绝对值去掉。
 
 ## 3. 积分反着认公式：配方、定正参数、查系数
 
@@ -65,7 +65,7 @@
 第一式要求 $`\lvert u\rvert<a`$。同表的第三式在 $`\lvert u\rvert>a`$ 的各区间成立：
 
 ```math
-\int\frac{du}{u\sqrt{u^2-a^2}}=\frac1a\operatorname{arcsec}\!\left(\frac{\lvert u\rvert}{a}\right)+C.
+\int\frac{du}{u\sqrt{u^2-a^2}}=\frac1a\mathrm{arcsec}\!\left(\frac{\lvert u\rvert}{a}\right)+C.
 ```
 
 **课件勘误：** 第 16 页总说明写 $`a\ne0`$，但第一式若用 $`\arcsin(u/a)`$，必须取 $`a>0`$；若保留任意非零参数，第一式右边改为 $`\arcsin(u/\lvert a\rvert)+C`$。例如 $`a=-2,u=0`$ 时，原被积式为 $`1/2`$，而 $`\arcsin(u/a)`$ 在该点的导数为 $`-1/2`$。

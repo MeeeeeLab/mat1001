@@ -1,6 +1,6 @@
 # MAT1001：核心知识点与易错辨析
 
-根据此前数学聊天中的疑问，对照上传的 Week 1–10 课件整理，并补全与这些问题相关的核心工具。保留概念辨析；具体作业的题号、数据和长计算省略，小例子只用于说明可迁移的方法。
+根据此前数学聊天中的疑问，对照上传的 Week 1–11 课件整理，并补全与这些问题相关的核心工具。保留概念辨析；具体作业的题号、数据和长计算省略，小例子只用于说明可迁移的方法。
 
 ## 笔记目录
 
@@ -31,6 +31,9 @@
 | [Week 10：反三角函数与复合上限](notes/week10-inverse-trig.md) | 主值、Theorem 1、配方、积分参数订正；英语读题 |
 | [Week 10：增长率比较](notes/week10-growth-rates.md) | 同阶、大 O、小 o、洛必达；英语读题 |
 | [Week 10：分部积分与三角积分](notes/week10-integration-parts-trig.md) | 选 u、端点项、递推、降幂及积化和差；英语读题 |
+| [Week 11 · 三角换元](notes/week11-trigonometric-substitution.md) | 三类根式、角度区间与绝对值、椭圆面积、配方 |
+| [Week 11 · 有理函数与部分分式](notes/week11-partial-fractions.md) | 真分式、重复与不可约因式、四次和五次分母、求系数 |
+| [Week 11 · 数值积分](notes/week11-numerical-integration.md) | 左右端点、中点、梯形、辛普森及误差上界 |
 | [国内高数补充](notes/domestic-calculus-supplement.md) | 无穷小的阶、指数型重要极限、等价替换、指数对数求导、洛必达、低阶泰勒、单调有界数列；Week 5–6 补充见相应主题笔记 |
 
 连续性在 Week 1，导数及可微性在 Week 2；为了方便辨析，相关概念仍放在同一篇中。相关变化率在 Week 3 末尾预告、Week 4 正式展开，保留在原变化率笔记中。
@@ -88,4 +91,4 @@
 
 仓库现址：[MeeeeeLab/mat1001](https://github.com/MeeeeeLab/mat1001)。
 
-更新：2026-11-16。
+更新：2026-11-23。
