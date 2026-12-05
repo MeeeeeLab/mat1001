@@ -1,6 +1,6 @@
 # MAT1001：核心知识点与易错辨析
 
-根据此前数学聊天中的疑问，对照上传的 Week 1–11 课件整理，并补全与这些问题相关的核心工具。保留概念辨析；具体作业的题号、数据和长计算省略，小例子只用于说明可迁移的方法。
+根据此前数学聊天中的疑问，对照上传的 Week 1–12 课件整理，并补全与这些问题相关的核心工具。保留概念辨析；具体作业的题号、数据和长计算省略，小例子只用于说明可迁移的方法。
 
 ## 笔记目录
 
@@ -34,6 +34,10 @@
 | [Week 11 · 三角换元](notes/week11-trigonometric-substitution.md) | 三类根式、角度区间与绝对值、椭圆面积、配方 |
 | [Week 11 · 有理函数与部分分式](notes/week11-partial-fractions.md) | 真分式、重复与不可约因式、四次和五次分母、求系数 |
 | [Week 11 · 数值积分](notes/week11-numerical-integration.md) | 左右端点、中点、梯形、辛普森及误差上界 |
+| [Week 12 · 反常积分](notes/week12-improper-integrals.md) | 双侧拆分、两类 p 型积分、直接比较与极限比较 |
+| [Week 12 · 指数变化与可分离微分方程](notes/week12-separable-equations.md) | 指数增长与衰减、平衡解、分离变量、隐式解 |
+| [Week 12 · 初值问题、斜率场与欧拉法](notes/week12-slope-fields-eulers-method.md) | 代入核验、画方向场、欧拉递推和误差 |
+| [Week 12 · 一阶线性微分方程](notes/week12-first-order-linear-equations.md) | 标准形式、积分因子、通解与特解 |
 | [国内高数补充](notes/domestic-calculus-supplement.md) | 无穷小的阶、指数型重要极限、等价替换、指数对数求导、洛必达、低阶泰勒、单调有界数列；Week 5–6 补充见相应主题笔记 |
 
 连续性在 Week 1，导数及可微性在 Week 2；为了方便辨析，相关概念仍放在同一篇中。相关变化率在 Week 3 末尾预告、Week 4 正式展开，保留在原变化率笔记中。
@@ -91,4 +95,4 @@
 
 仓库现址：[MeeeeeLab/mat1001](https://github.com/MeeeeeLab/mat1001)。
 
-更新：2026-11-23。
+更新：2026-12-05。
