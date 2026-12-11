@@ -1,6 +1,6 @@
 # MAT1001：核心知识点与易错辨析
 
-根据此前数学聊天中的疑问，对照上传的 Week 1–12 课件整理，并补全与这些问题相关的核心工具。保留概念辨析；具体作业的题号、数据和长计算省略，小例子只用于说明可迁移的方法。
+根据此前数学聊天中的疑问，对照上传的 Week 1–13 课件整理，并补全与这些问题相关的核心工具。保留概念辨析；具体作业的题号、数据和长计算省略，小例子只用于说明可迁移的方法。
 
 ## 笔记目录
 
@@ -38,6 +38,10 @@
 | [Week 12 · 指数变化与可分离微分方程](notes/week12-separable-equations.md) | 指数增长与衰减、平衡解、分离变量、隐式解 |
 | [Week 12 · 初值问题、斜率场与欧拉法](notes/week12-slope-fields-eulers-method.md) | 代入核验、画方向场、欧拉递推和误差 |
 | [Week 12 · 一阶线性微分方程](notes/week12-first-order-linear-equations.md) | 标准形式、积分因子、通解与特解 |
+| [Week 13 · 指数增长、衰减与牛顿冷却定律](notes/week13-exponential-applications.md) | 比例与速率、倍增时间、半衰期、温差模型 |
+| [Week 13 · 线性阻力运动与混合问题](notes/week13-resistance-mixtures.md) | 滑行距离、进出流量、可变体积和积分因子 |
+| [Week 13 · 自治方程、相线与稳定性](notes/week13-autonomous-equations.md) | 平衡解、相线、凹凸、冷却与终端速度 |
+| [Week 13 · 逻辑斯蒂增长与环境承载量](notes/week13-logistic-growth.md) | 相对增长率、长期趋势、S 形曲线与增长最快点 |
 | [国内高数补充](notes/domestic-calculus-supplement.md) | 无穷小的阶、指数型重要极限、等价替换、指数对数求导、洛必达、低阶泰勒、单调有界数列；Week 5–6 补充见相应主题笔记 |
 
 连续性在 Week 1，导数及可微性在 Week 2；为了方便辨析，相关概念仍放在同一篇中。相关变化率在 Week 3 末尾预告、Week 4 正式展开，保留在原变化率笔记中。
@@ -95,4 +99,4 @@
 
 仓库现址：[MeeeeeLab/mat1001](https://github.com/MeeeeeLab/mat1001)。
 
-更新：2026-12-05。
+更新：2026-12-11。
